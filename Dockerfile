@@ -1,4 +1,4 @@
-#Use ooficial OPEN JDK image
+#Use official OPEN JDK image
 FROM openjdk:17
 #Set working directory
 WORKDIR /app
